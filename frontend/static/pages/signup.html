@@ -1,0 +1,41 @@
+<section class="auth-page">
+  <div class="auth-panel">
+    <h1>회원가입</h1>
+    <p>가입 후 이메일 인증을 완료하면 로그인할 수 있습니다.</p>
+    <form class="form" data-signup-form>
+      <div class="field">
+        <label for="signup-name">이름</label>
+        <input
+          id="signup-name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+        />
+      </div>
+      <div class="field">
+        <label for="signup-email">이메일</label>
+        <input
+          id="signup-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+        />
+      </div>
+      <div class="field">
+        <label for="signup-password">비밀번호</label>
+        <input
+          id="signup-password"
+          name="password"
+          type="password"
+          autocomplete="new-password"
+          minlength="8"
+          required
+        />
+      </div>
+      <button type="submit">가입하기</button>
+      <p class="message" data-message></p>
+    </form>
+  </div>
+</section>

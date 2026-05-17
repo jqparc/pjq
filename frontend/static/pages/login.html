@@ -1,0 +1,34 @@
+<section class="auth-page">
+  <div class="auth-panel">
+    <h1>로그인</h1>
+    <p>인증이 완료된 이메일과 비밀번호로 접속하세요.</p>
+    <form class="form" data-login-form>
+      <div class="field">
+        <label for="login-email">이메일</label>
+        <input
+          id="login-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+        />
+      </div>
+      <div class="field">
+        <label for="login-password">비밀번호</label>
+        <input
+          id="login-password"
+          name="password"
+          type="password"
+          autocomplete="current-password"
+          required
+        />
+      </div>
+      <button type="submit">로그인</button>
+      <button class="button secondary" type="button" data-resend-verification>
+        인증 메일 다시 받기
+      </button>
+      <p class="message" data-message></p>
+      <a class="text-link" href="/forgot-password" data-link>비밀번호를 잊으셨나요?</a>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Starter</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+    <script type="module" src="/static/js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-row">
+        <a class="brand" href="/" data-link>Web Starter</a>
+        <div class="auth-links" aria-label="계정 메뉴">
+          <a href="/login" data-link>로그인</a>
+          <a class="button-link" href="/signup" data-link>회원가입</a>
+        </div>
+      </div>
+      <nav class="nav" aria-label="주요 메뉴" hidden></nav>
+      <nav class="subnav" aria-label="하위 메뉴" hidden></nav>
+    </header>
+
+    <main id="app" class="app-shell" tabindex="-1"></main>
+  </body>
+</html>
